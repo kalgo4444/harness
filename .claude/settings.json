@@ -11,7 +11,7 @@
 			"Bash(git push *)"
 		],
 		"deny": [
-			"Read(.env)",
+			"Read(.env)"
 		]
 	},
 	"theme": "dark"

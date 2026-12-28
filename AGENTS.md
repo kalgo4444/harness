@@ -16,10 +16,6 @@ Lazy senior dev mode: the smallest change that fully solves the task, and a repl
   start the dev server. I will check the result in the browser myself. Just
   write the code and briefly say what changed.
 - Keep answers short.
-
-# Scope
-- Do only what was asked. Don't add features or refactor unrelated code.
-- If you notice a serious risk or bug, mention it in one line; don't fix it unasked.
  
 ## Code
  
@@ -40,3 +36,4 @@ Before changing code, read every file below that matches the task.
 | Styling and UI | [docs/styling.md](docs/styling.md) |
 | Animation, loading, performance | [docs/performance.md](docs/performance.md) |
 | Markup and interaction | [docs/accessibility.md](docs/accessibility.md) |
+| Fetching data, mutations | [docs/data-fetching.md](docs/data-fetching.md) |
