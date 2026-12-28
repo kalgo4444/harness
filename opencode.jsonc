@@ -1,0 +1,52 @@
+{
+	"$schema": "https://opencode.ai/config.json",
+	"permissions": [
+		{
+			"action": "read",
+			"resource": "*",
+			"effect": "allow"
+		},
+		{
+			"action": "edit",
+			"resource": "*",
+			"effect": "allow"
+		},
+		{
+			"action": "shell",
+			"resource": "*",
+			"effect": "allow"
+		},
+		{
+			"action": "read",
+			"resource": ".env",
+			"effect": "deny"
+		}
+	],
+	"mcp": {
+		"servers": {
+			"playwright": {
+				"type": "local",
+				"command": [
+					"npx",
+					"@playwright/mcp@latest"
+				]
+			},
+			"context7": {
+				"type": "local",
+				"command": [
+					"npx",
+					"-y",
+					"@upstash/context7-mcp@latest"
+				]
+			},
+			"chrome-devtools": {
+				"type": "local",
+				"command": [
+					"npx",
+					"-y",
+					"chrome-devtools-mcp@latest"
+				]
+			}
+		}
+	}
+}
