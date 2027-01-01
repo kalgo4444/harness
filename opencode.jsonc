@@ -17,8 +17,28 @@
 			"effect": "allow"
 		},
 		{
+			"action": "shell",
+			"resource": "*.env*",
+			"effect": "deny"
+		},
+		{
 			"action": "read",
-			"resource": ".env",
+			"resource": "*.env",
+			"effect": "deny"
+		},
+		{
+			"action": "read",
+			"resource": "*.env.*",
+			"effect": "deny"
+		},
+		{
+			"action": "edit",
+			"resource": "*.env",
+			"effect": "deny"
+		},
+		{
+			"action": "edit",
+			"resource": "*.env.*",
 			"effect": "deny"
 		}
 	],
@@ -26,25 +46,23 @@
 		"servers": {
 			"playwright": {
 				"type": "local",
-				"command": [
-					"npx",
-					"@playwright/mcp@latest"
-				]
+				"command": ["npx", "@playwright/mcp@latest"]
 			},
 			"context7": {
 				"type": "local",
-				"command": [
-					"npx",
-					"-y",
-					"@upstash/context7-mcp@latest"
-				]
+				"command": ["npx", "-y", "@upstash/context7-mcp@latest"]
 			},
 			"chrome-devtools": {
 				"type": "local",
-				"command": [
-					"npx",
+				"command": ["npx", "-y", "chrome-devtools-mcp@latest"]
+			},
+			"filesystem": {
+				"description": "Secure filesystem access for Claude Code with configurable directory permissions and file operations.",
+				"command": "npx",
+				"args": [
 					"-y",
-					"chrome-devtools-mcp@latest"
+					"@modelcontextprotocol/server-filesystem@latest",
+					"/path/to/allowed/files"
 				]
 			}
 		}
