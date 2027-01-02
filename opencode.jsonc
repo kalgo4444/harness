@@ -41,30 +41,5 @@
 			"resource": "*.env.*",
 			"effect": "deny"
 		}
-	],
-	"mcp": {
-		"servers": {
-			"playwright": {
-				"type": "local",
-				"command": ["npx", "@playwright/mcp@latest"]
-			},
-			"context7": {
-				"type": "local",
-				"command": ["npx", "-y", "@upstash/context7-mcp@latest"]
-			},
-			"chrome-devtools": {
-				"type": "local",
-				"command": ["npx", "-y", "chrome-devtools-mcp@latest"]
-			},
-			"filesystem": {
-				"description": "Secure filesystem access for Claude Code with configurable directory permissions and file operations.",
-				"command": "npx",
-				"args": [
-					"-y",
-					"@modelcontextprotocol/server-filesystem@latest",
-					"/path/to/allowed/files"
-				]
-			}
-		}
-	}
+	]
 }

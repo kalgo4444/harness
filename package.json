@@ -1,0 +1,21 @@
+{
+	"name": "harness",
+	"version": "1.0.0",
+	"description": "Universal MCP and skills plugin for Claude Code and OpenCode.",
+	"type": "module",
+	"main": ".opencode/plugins/harness.js",
+	"keywords": [
+		"mcp",
+		"skills",
+		"claude-code",
+		"opencode"
+	],
+	"files": [
+		"index.js",
+		".opencode/plugins/harness.js",
+		"skills",
+		".mcp.json",
+		"README.md",
+		"LICENSE"
+	]
+}

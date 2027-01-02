@@ -1,0 +1,16 @@
+{
+	"name": "harness",
+	"version": "1.0.0",
+	"description": "MCP servers and skills for Claude Code and OpenCode: browser automation, docs lookup, security audits, UI review, diagrams and decision making.",
+	"author": {
+		"name": "The Kalgo4444 Harness"
+	},
+	"repository": "https://github.com/kalgo4444/harness",
+	"keywords": [
+		"mcp",
+		"skills",
+		"playwright",
+		"context7",
+		"security-audit"
+	]
+}

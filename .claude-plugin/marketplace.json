@@ -1,0 +1,13 @@
+{
+	"name": "harness",
+	"owner": {
+		"name": "The Kalgo4444 Harness"
+	},
+	"plugins": [
+		{
+			"name": "harness",
+			"source": "./",
+			"description": "MCP servers and skills for Claude Code and OpenCode: browser automation, docs lookup, security audits, UI review, diagrams and decision making."
+		}
+	]
+}
